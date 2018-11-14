@@ -1,0 +1,53 @@
+Welcome to the SchedulerBot wiki!
+
+# Command List
+
+**NOTE:** This command list is a work in progress. All of the bot's commands are listed here but may not have descriptions and examples. You can find greater details on the command's usage by typing `+help <command>` with the bot itself, where `<command>` is the command that you want to look up.
+
+All command examples assume the use of the default `+` command prefix.
+
+## General Commands
+
+Command | Description | Syntax | Example
+---|---|---|---
+**init** | Initialises the guild calendar with a specific TZ timezone. This command **must** be run first before creating events. See [this link](http://bit.ly/tz-timezones) under the TZ column for a list of valid timezones. | `init <timezone>`; `<timezone>`: A timezone name from the TZ database (case-sensitive) | `+init America/Los_Angeles`
+**ping** | Pings the bot. | `ping` | `+ping`
+**info** | Get information about the bot. | `info` | `+info`
+**prefix** | View the bot's current prefix | `prefix` | `+prefix`
+**time** | Get the current time in the set timezone. *NOTE: You must initialise the calendar's timezone first with the `init` command before using this command. | `time` | `+time`
+**support** | Get an invite link to the bot's support Discord server. | `support` | `+support`
+**invite** | Get an invite link for the bot. | `invite` | `+invite`
+
+## Event Commands
+
+Command | Description | Syntax | Example
+---|---|---|---
+**event** | | |
+**event list** | | |
+**event update** | | |
+**event delete** | | |
+**event rsvp** | | |
+
+To be completed
+
+## Permissions Commands
+
+Command | Description | Syntax | Example
+---|---|---|---
+**perms allow** | | |
+**perms deny** | | |
+**perms show** | | |
+**perms nodes** | | |
+
+To be completed
+
+## Settings Commands
+
+Command | Description | Syntax | Example
+---|---|---|---
+**settings** | | |
+**settings prefix** | | |
+**settings defaultchannel** | | |
+**settings timezone** | | |
+
+To be completed
