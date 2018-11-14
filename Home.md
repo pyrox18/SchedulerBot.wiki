@@ -17,6 +17,7 @@ Command | Description | Syntax | Example
 **time** | Get the current time in the set timezone. *NOTE: You must initialise the calendar's timezone first with the `init` command before using this command. | `time` | `+time`
 **support** | Get an invite link to the bot's support Discord server. | `support` | `+support`
 **invite** | Get an invite link for the bot. | `invite` | `+invite`
+**help** | Get help for using the bot. | `help [command]`; `[command]`: The command that you would like to get additional help for (optional) | `+help`, `+help event update`, `+help settings`
 
 ## Event Commands
 
