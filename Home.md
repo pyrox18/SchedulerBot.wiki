@@ -1,5 +1,12 @@
 Welcome to the SchedulerBot wiki!
 
+# Quick Start
+
+1. [Invite the bot](http://bit.ly/schedulerbot-discord) to your Discord server.
+2. Run `+init <timezone>` with a timezone of your choice (e.g. `+init America/Los_Angeles`). See [this link](http://bit.ly/tz-timezones) under the TZ column for a list of valid timezones.
+3. Create your first event (e.g. `+event CSGO Scrims 30 Dec 8pm-10pm`).
+4. Sit back and wait for the bot to notify you when your event is starting!
+
 # Command List
 
 **NOTE:** This command list is a work in progress. All of the bot's commands are listed here but may not have descriptions and examples. You can find greater details on the command's usage by typing `+help <command>` with the bot itself, where `<command>` is the command that you want to look up.
